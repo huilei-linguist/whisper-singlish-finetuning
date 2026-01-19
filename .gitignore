@@ -1,0 +1,25 @@
+# Data & outputs
+data/*
+outputs/*
+*.csv
+*.tsv
+
+# Model artifacts
+*.pt
+*.bin
+*.safetensors
+checkpoint-*/
+final/
+runs/
+wandb/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+archive/
